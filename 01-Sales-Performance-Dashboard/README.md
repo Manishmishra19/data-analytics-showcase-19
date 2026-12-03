@@ -9,7 +9,7 @@ Key Metrics
 Total Sales: ₹1.996 Cr,
 Total Profit: ₹40.34 L ,
 Profit Margin: 20.21% ,
-Total Orders: 1,200 ,
+Total Orders: 1,200 unique orders ,
 Return Rate: 8.08% ,
 Average Customer Rating: 3.96/5
 
@@ -42,5 +42,16 @@ Dashboard Features
 (c). Sales channel performance ,
 (d). Profitability tracking ,
 (e). Order and return analysis .
+(f). 8 dashboard screenshots showcasing key visualizations
+
+
+## SQL Analysis
+
+12 SQL queries covering:
+- Sales and profitability analysis
+- Regional and product performance
+- Monthly and Year-over-Year sales trends
+- Customer revenue ranking
+- Return rate and discount analysis
 
 Project Type: Data Analytics Portfolio Project
