@@ -1,13 +1,19 @@
-Sales Performance Dashboard Dataset
+# Sales Performance Dashboard – Dataset
 
+## Dataset Overview
 This folder contains the dataset used for the Sales Performance Dashboard project.
 
-Dataset Details:
-- Total Orders: 1,200
-- Total Sales: ₹1.996 Cr
-- Total Profit: ₹40.34 L
-- Regions: South, West, North and East
-- Sales Channels: Website, Mobile App, Marketplace and Store
+## Dataset Details
+- **Total Orders:** 1,200
+- **Total Sales:** ₹1.996 Crore
+- **Total Profit:** ₹40.34 Lakh
+- **Regions:** South, West, North, and East
+- **Sales Channels:** Website, Mobile App, Marketplace, and Store
 
-Purpose:
-To analyze sales performance, profitability, regional trends, sales channels and returns using Power BI, SQL and Excel.
+## Project Purpose
+The dataset is used to analyze sales performance, profitability, regional trends, sales channel performance, and product returns.
+
+## Tools Used
+- Microsoft Excel
+- SQL
+- Power BI
