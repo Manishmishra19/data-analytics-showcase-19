@@ -1,7 +1,9 @@
-# Dataset
+# Customer Experience Analytics – Dataset
 
-This folder contains the dataset used for Customer Experience Analytics.
+## Dataset Overview
+This folder contains the dataset used for the Customer Experience Analytics project.
 
+## Purpose
 The dataset is used to analyze customer interactions, satisfaction scores, resolution performance, response time, and support efficiency.
 
 ## Key Metrics
@@ -11,3 +13,7 @@ The dataset is used to analyze customer interactions, satisfaction scores, resol
 - Average First Response Time
 - First Contact Resolution (FCR)
 - Escalation Rate
+
+## Tools Used
+- Microsoft Excel
+- Power BI
